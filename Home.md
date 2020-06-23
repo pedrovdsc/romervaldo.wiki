@@ -1,0 +1,1 @@
+Bem vindo a wikipedia do Romervaldo, o bot criado para o grupo de estudos de línguas mais irado da face da terra.
